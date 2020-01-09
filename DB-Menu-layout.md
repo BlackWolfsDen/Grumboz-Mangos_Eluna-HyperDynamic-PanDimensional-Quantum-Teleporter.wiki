@@ -1,4 +1,6 @@
-# Here is a list of the filter settings
+Here you can add custom menus to your teleporter and limit how they can become accessible.
+
+# Here is a list of the settings
 1. **menu_id**
      - this entry is a sequential entry id that is used to link entries to a menu.
 
