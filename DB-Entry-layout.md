@@ -21,16 +21,16 @@
 6. **map_id**
      - entry map id
 
-7. **x**
+7. **"x"**
      - entry x float value.
 
-8. **y**
+8. **"y"**
      - entry y float value.
 
-9. **z**
+9. **"z"**
      - entry z float value.
 
-10. **o**
+10. **"o"**
      - entry o float value.
 
 11. **entry_expansion_low**
