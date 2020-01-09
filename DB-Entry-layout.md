@@ -1,1 +1,1 @@
-r
+# **Here is a list of filter settings : **
