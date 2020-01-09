@@ -1,4 +1,6 @@
-# **Here is a list of filter settings :**
+here is where you can add custom teleport entries and link them to a menu, and limit them based on how you set it.
+
+# **Here is a list of settings :**
 
 **menu_id**
      - this id links this entry to its menu.
