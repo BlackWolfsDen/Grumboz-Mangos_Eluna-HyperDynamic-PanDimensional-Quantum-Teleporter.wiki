@@ -1,4 +1,4 @@
-here is where you can add custom teleport entries and link them to a menu, and limit them based on how you set it.
+here is where you can 1 - add custom teleport entries 2 - link them to a menu and 3 - limit how they become accessible.
 
 # **Here is a list of settings :**
 
