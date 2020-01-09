@@ -1,1 +1,1 @@
-# Here is a list of the filter settings : 
+# Here is a list of the filter settings
