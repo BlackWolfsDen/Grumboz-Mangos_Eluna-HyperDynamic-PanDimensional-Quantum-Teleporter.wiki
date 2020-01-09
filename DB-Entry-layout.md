@@ -9,7 +9,8 @@ here is where you can 1 - add custom teleport entries 2 - link them to a menu an
      - the name of the entry location.
 
 **entry_icon_id**
-     - This is the GossipMenu icon: 
+     - This is the GossipMenu icon:
+
           - 0=bubble::1=bag::2=flight::3=book::4=wheel::5=wheel
           - 6=bag dot::7=bubble dots::8=tabard::9=2swords::10=dot
 
